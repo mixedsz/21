@@ -1,0 +1,239 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+* {
+    font-family: 'Inter', sans-serif;
+	user-select: none;
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	background: transparent;
+}
+
+.playerlist::-webkit-scrollbar {
+	width: 8px;
+}
+
+.playerlist::-webkit-scrollbar-track {
+	background: transparent;
+	border-radius: 8px;
+}
+
+.playerlist::-webkit-scrollbar-thumb {
+	background: linear-gradient(180deg, #8b5cf6 0%, #6366f1 100%);
+	border-radius: 8px;
+}
+
+.playerlist::-webkit-scrollbar-thumb:hover {
+	background: linear-gradient(180deg, #a78bfa 0%, #818cf8 100%);
+}
+
+.playerlist {
+	-ms-overflow-style: none;  /* IE and Edge */
+	scrollbar-width: thin;  /* Firefox */
+	scrollbar-color: #8b5cf6 rgba(0, 0, 0, 0.3);
+}
+
+html {
+	color: #ffffff;
+	font-family: 'Inter', sans-serif;
+	font-weight: 500;
+}
+
+#wrap {
+	font-family: 'Inter', sans-serif;
+	font-weight: 500;
+	width: 80vw;
+	min-height: 320px;
+	margin-top: 2%;
+	margin-left: auto;
+	margin-right: auto;
+	background: linear-gradient(135deg, rgba(88, 28, 135, 0.85) 0%, rgba(59, 7, 100, 0.9) 50%, rgba(30, 17, 46, 0.95) 100%);
+	backdrop-filter: blur(8px);
+	color: rgba(255, 255, 255, 0.95);
+	border-radius: 0;
+	border: 1px solid rgba(196, 181, 253, 0.4);
+	box-shadow: 0 0px 0px rgba(88, 28, 135, 0.3), 0 0px 0px rgba(30, 17, 46, 0.4);
+	overflow: hidden;
+	clip-path: none;
+}
+
+.playerlist {	
+    max-height: 800px;
+    overflow-y: auto;
+    width: 100%;
+	padding: 0 20px;
+}
+
+#playerlist {
+	max-height: 80%;
+	border-collapse: separate;
+	border-spacing: 0;
+}
+
+tbody {
+    position: relative;
+    display: table;
+    width: 100%;
+}
+
+.heading {
+    top: 0;
+    position: sticky;
+    width: 100%;
+    left: 0;
+    background: linear-gradient(135deg, rgba(107, 33, 168, 0.7) 0%, rgba(67, 16, 124, 0.8) 100%);
+    backdrop-filter: blur(8px);
+    right: 0;
+	border-bottom: 2px solid rgba(139, 92, 246, 0.5);
+}
+
+p {
+	font-family: 'Inter', sans-serif;
+	font-weight: 600;
+	float: left;
+	margin-left: 20px;
+	padding-left: 16px;
+	font-size: 18px;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.header {
+	font-family: 'Inter', sans-serif;
+	font-weight: 600;
+	height: auto;
+	width: 100%;
+	background: linear-gradient(135deg, rgba(107, 33, 168, 0.6) 0%, rgba(67, 16, 124, 0.7) 100%);
+	padding: 0;
+	border-radius: 0;
+	border-bottom: 1px solid rgba(139, 92, 246, 0.4);
+}
+
+.jobs {
+	font-family: 'Inter', sans-serif;
+	font-weight: 600;
+	padding: 20px 0;
+	background: transparent;
+	height: auto;
+	width: 100%;
+	border-radius: 0;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 10px;
+}
+
+.jobs p {
+	font-family: 'Inter', sans-serif;
+	font-weight: 600;
+	margin: 0;
+	padding: 8px 16px;
+	background: linear-gradient(135deg, rgba(107, 33, 168, 0.4) 0%, rgba(67, 16, 124, 0.5) 100%);
+	border-radius: 16px;
+	border: 1px solid rgba(139, 92, 246, 0.4);
+	float: none;
+	text-align: center;
+	transition: all 0.3s ease;
+	backdrop-filter: blur(4px);
+}
+
+.jobs p:hover {
+	background: linear-gradient(135deg, rgba(139, 92, 246, 0.6) 0%, rgba(107, 33, 168, 0.7) 100%);
+	transform: translateY(-2px);
+	box-shadow: 0 4px 16px rgba(107, 33, 168, 0.4);
+}
+
+.jobs p i {
+	margin-right: 8px;
+	color: #8b5cf6;
+}
+
+table {
+	text-align: left;
+	color: white;
+	overflow: auto;
+	margin-top: 20px;
+	width: 100%;
+	background: linear-gradient(135deg, rgba(67, 16, 124, 0.3) 0%, rgba(30, 17, 46, 0.4) 100%);
+	border-radius: 0;
+	backdrop-filter: blur(6px);
+}
+
+th, td {
+	font-family: 'Inter', sans-serif;
+	font-weight: 500;
+	padding: 12px 20px;
+	border-bottom: 1px solid rgba(139, 92, 246, 0.1);
+}
+
+th {
+	font-family: 'Inter', sans-serif;
+	font-weight: 700;
+	padding-top: 16px;
+	height: 50px;
+	background: linear-gradient(135deg, rgba(107, 33, 168, 0.6) 0%, rgba(67, 16, 124, 0.7) 100%);
+	color: #c4b5fd;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	font-size: 0.8vw;
+}
+
+th:first-child {
+	border-radius: 0;
+}
+
+th:last-child {
+	border-radius: 0;
+}
+
+tr {
+	font-family: 'Inter', sans-serif;
+	font-weight: 500;
+	font-size: 0.7vw;
+	height: 20px;
+	transition: all 0.2s ease;
+}
+
+tr:hover {
+	background: linear-gradient(135deg, rgba(107, 33, 168, 0.2) 0%, rgba(67, 16, 124, 0.3) 100%);
+}
+
+tr.heading {
+	font-family: 'Inter', sans-serif;
+	font-weight: 700;
+	font-size: 0.8vw;
+	color: rgba(255, 255, 255, 0.95);
+}
+
+tr.heading:hover {
+	background: transparent;
+}
+
+.serverinfo {
+	font-family: 'Inter', sans-serif;
+	font-weight: 600;
+	font-size: 1vw;
+	text-align: center;
+	padding: 20px;
+	background: linear-gradient(135deg, rgba(67, 16, 124, 0.5) 0%, rgba(30, 17, 46, 0.6) 100%);
+	border-top: 1px solid rgba(139, 92, 246, 0.4);
+	color: #e5e7eb;
+	backdrop-filter: blur(6px);
+}
+
+.hero-image {
+	background-image: url("https://cdn.discordapp.com/attachments/822133088967589930/937822571968204870/mercury_banner.gif?ex=689efe95&is=689dad15&hm=527ec4fe8101427f5229949e10ade87a2a21f9fae4310f5f9496c4e170135c61&");
+	
+	/* Set a specific height */
+	height: 80px;
+	width: 100%;
+	
+	/* Position and center the image to scale nicely on all screens */
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	border-radius: 0;
+	margin-top: 10px;
+}
